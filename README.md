@@ -1,0 +1,3 @@
+- This is a task manager project created using Spring Boot and Spring Security for the backend and Angular for the frontend.
+- A SQL database is also integrated
+- To add a level of security, I implemented JWT authentication
