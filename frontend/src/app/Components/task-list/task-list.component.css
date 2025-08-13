@@ -1,0 +1,142 @@
+.todos {
+  max-width: 700px; /* Adjust as needed */
+  margin: 0 auto;
+  /*padding: 20px;*/
+  border: 3px solid aliceblue;
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 5px lightblue;
+}
+
+.todo-form {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px; /* Space between form and todo items */
+}
+
+.todo-input {
+  flex: 1; /* Take up remaining space */
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  margin-right: 10px; /* Small margin between input and button */
+}
+
+.todo-submit {
+  background-color: #0d7bce;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.todo-submit:hover {
+  background-color: #095c95; /* Darker shade of primary color */
+}
+
+.custom-icon {
+  color: #0d7bce; /* Icon color */
+  font-size: 20px;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  margin-top: 5px;
+}
+
+.todo:hover{
+  /*background-color: #c7e2f8;*/
+  background-color: lightblue;
+}
+
+.todo:nth-child(even) {
+  background-color: #eee;
+}
+
+.todo:nth-child(even):hover {
+  /*background-color: #c7e2f8;*/
+  background-color: lightblue;
+
+}
+
+.todo:last-of-type {
+  border-bottom: 0;
+}
+
+.todo .id {
+  flex: 1 1 50px;
+  color: #2c2c2c;
+
+}
+
+.todo .content {
+  flex: 1 1 100%;
+  color: #2c2c2c;
+}
+
+.todo.done .content {
+  text-decoration: line-through;
+  color: red;
+}
+
+.fa-trash {
+  margin-left: auto; /* Push trash icon to the right */
+}
+
+.todos .add-button {
+  padding: 10px;
+  border-radius: 20px;
+  border-color: #0d7bce;
+}
+
+.add-button {
+  width: 40px; /* Adjust the width and height as needed */
+  height: 40px;
+  border-radius: 50%; /* Makes the button round */
+  background-color: #ffffff; /* Button background color */
+  border: 2px solid #0d7bce; /* Button border color and thickness */
+  cursor: pointer;
+  outline: none; /* Removes default focus outline */
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s; /* Smooth transition */
+}
+
+.add-button:hover {
+  background-color: #0d7bce; /* Button background color on hover */
+  color: #ffffff; /* Button text color on hover */
+  border-color: #0d7bce; /* Button border color on hover */
+}
+
+.add-button:focus {
+  outline: none; /* Removes focus outline */
+  border-color: #0d7bce; /* Button border color on focus */
+}
+
+/*.description-icon-container {*/
+/*  display: flex;*/
+/*  align-items: center;*/
+/*}*/
+
+.description {
+  cursor: pointer; /* Change cursor to pointer on hover */
+  margin-right: 10px; /* Adjust margin if needed */
+}
+
+.i.fa-solid.fa-comment {
+  /* Additional styling for the icon if needed */
+}
+
+.calendar{
+  padding: 7px;
+  border-radius: 50px;
+  border-color: #6ab6ef;
+  width: 200px;
+}

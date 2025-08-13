@@ -1,0 +1,16 @@
+<div class="todos">
+  <h1 style="color:#595959; text-align:center; margin-top: 150px; margin-bottom: 30px;">Todo List</h1>
+  <form>
+    <input type="text"
+           name="inputTodo"
+           placeholder="Enter a new task..."
+           class="todo-input"
+           [(ngModel)]="inputTodo" appAutoFocus
+    >
+
+    <button class="add-button" (click)="addTodo()">
+      <i class="fa-solid fa-plus fa-lg custom-icon" style="color: #595959;" (click)="addTodo()"></i>
+    </button>
+  </form>
+</div>
+

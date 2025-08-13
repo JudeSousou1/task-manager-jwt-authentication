@@ -1,0 +1,30 @@
+.header {
+  /*text-align: center;*/
+  padding: 15px;
+  /*background-color: lightblue;*/
+  background-color: #515151;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /*color: #595959;*/
+  color: #ffffff;
+
+
+}
+
+.tab button{
+  margin-right: 10px;
+  padding: 12px;
+  border-radius: 7px;
+  border: none;
+  font-size: 17px;
+  /*background-color: #eceded;*/
+  background-color: #ffffff;
+  color: #595959;
+}
+
+.tab button:hover{
+  /*background-color: #6ab6ef;*/
+  background-color: #96c5d5;
+  color: #ffffff;
+}
